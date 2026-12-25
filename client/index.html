@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Book an appointment</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1 id="title">Book an appointment</h1>
+    <p id="notice" role="status"></p>
+
+    <form id="form" hidden>
+      <label>Service
+        <select name="service" required></select>
+      </label>
+      <label>Day
+        <input name="day" type="date" required>
+      </label>
+      <fieldset>
+        <legend>Time (<span id="zone"></span>)</legend>
+        <div id="slots"></div>
+      </fieldset>
+      <label>Your name
+        <input name="name" autocomplete="name" maxlength="100" required>
+      </label>
+      <label>Email or phone
+        <input name="contact" maxlength="120" required>
+      </label>
+      <button>Book</button>
+    </form>
+
+    <section id="appointment" hidden aria-labelledby="appointment-title">
+      <h2 id="appointment-title"></h2>
+      <p id="details"></p>
+      <div id="link-box" hidden>
+        <p>Save this private link. It is the only way to see or cancel this appointment online, and we cannot show it again.</p>
+        <p><a id="link"></a></p>
+        <button id="copy" type="button">Copy link</button>
+      </div>
+      <button id="cancel" type="button" class="plain" hidden>Cancel this appointment</button>
+      <p><a href="index.html" id="again">Book another appointment</a></p>
+    </section>
+  </main>
+</body>
+</html>

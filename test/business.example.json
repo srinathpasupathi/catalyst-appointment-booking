@@ -1,0 +1,21 @@
+{
+  "name": "Example Clinic",
+  "timeZone": "Europe/London",
+  "minNoticeMinutes": 60,
+  "maxDaysAhead": 60,
+  "services": [
+    { "id": "checkup", "name": "Check-up", "minutes": 30 },
+    { "id": "consultation", "name": "Consultation", "minutes": 60 },
+    { "id": "follow-up", "name": "Follow-up", "minutes": 15 }
+  ],
+  "hours": {
+    "mon": [["09:00", "12:30"], ["13:30", "17:00"]],
+    "tue": [["09:00", "12:30"], ["13:30", "17:00"]],
+    "wed": [["09:00", "12:30"]],
+    "thu": [["09:00", "12:30"], ["13:30", "19:00"]],
+    "fri": [["09:00", "12:30"], ["13:30", "17:00"]],
+    "sat": [],
+    "sun": []
+  },
+  "closedDates": ["2027-01-01"]
+}

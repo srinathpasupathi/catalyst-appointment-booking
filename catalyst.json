@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "targets": ["booking_api"],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "client"
+  }
+}
