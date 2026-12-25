@@ -4,6 +4,8 @@ A public booking page on Catalyst by Zoho for a small clinic or salon: visitors 
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
+
 - Two people cannot book the same time, also when the services have different lengths.
 - Opening hours are in the time zone of the business and stay right when the clocks change.
 - Pressing Book twice, or losing the connection, does not make a second appointment.
