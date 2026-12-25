@@ -25,7 +25,7 @@ Public appointment booking on Catalyst by Zoho. One static page, one Advanced I/
 - Use `@zcatalyst/auth` 1.0.1 and `@zcatalyst/datastore` 1.0.0, exact versions, Node 22 or later, stack `node24`. On Node 20 an unpinned install silently gives 0.0.x.
 - Do not add `zcatalyst-sdk-node`. It has been [deprecated since 1 October 2026](https://docs.catalyst.zoho.com/en/announcements/2026/js-sdk-launch/).
 - Pass `scope` to every `zcAuth.init`, and `app` to every component: `new Datastore(app)`. Always pass the app to the service class, so calls run with the scope you chose.
-- `executeZCQLQuery` is a method of `Datastore` and returns rows wrapped as `{ TableName: { ... } }`. Numbers come back as text. A query returns at most 300 rows.
+- `executeZCQLQuery` is a method of `Datastore` and returns rows wrapped as `{ TableName: { ... } }`. Numbers come back as text. A query returns at most 300 rows by default.
 - Failed calls reject with a plain object `{ statusCode, code, message }`, not an `Error`.
 - The SDK repeats a request after a connection error, so an insert can report a duplicate of itself. `booking_id` is the owner token: read the row back and compare.
 - Catalyst can answer 429 before the function runs, when many requests arrive at once. Clients should try again.
@@ -40,3 +40,7 @@ Public appointment booking on Catalyst by Zoho. One static page, one Advanced I/
 - Slots are counted in UTC. Do not add minutes to local clock times.
 - Store only the hash of the token, and never put the token in a URL path or query.
 - No route may return names or contact details without the token.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).

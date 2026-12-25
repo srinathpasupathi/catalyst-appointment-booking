@@ -177,6 +177,10 @@ The page always shows the time at the business and names the time zone, because 
 
 If you need payments, staff calendars, reminders or calendar sync, use a finished booking product such as [Zoho Bookings](https://www.zoho.com/bookings/). Do not ask for medical details with this form. Use this when you want a small booking page you can change, or a pattern for claiming something only once.
 
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
+
 ## Related examples
 
 - [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals): submit, approve and reject expenses with an audit trail
