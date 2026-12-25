@@ -177,6 +177,15 @@ The page always shows the time at the business and names the time zone, because 
 
 If you need payments, staff calendars, reminders or calendar sync, use a finished booking product such as [Zoho Bookings](https://www.zoho.com/bookings/). Do not ask for medical details with this form. Use this when you want a small booking page you can change, or a pattern for claiming something only once.
 
+## Related examples
+
+- [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals): submit, approve and reject expenses with an audit trail
+- [catalyst-feedback-board](https://github.com/srinathpasupathi/catalyst-feedback-board): collect ideas and votes from visitors
+- [catalyst-helpdesk](https://github.com/srinathpasupathi/catalyst-helpdesk): tickets, replies and internal notes
+- [catalyst-leave-requests](https://github.com/srinathpasupathi/catalyst-leave-requests): let people ask for days off and keep every balance right
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
+
 ## License
 
 MIT
